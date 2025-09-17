@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generative AI Tools: My Current Stance and Reflections</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      transition: background-color 0.3s, color 0.3s;
+    }
+    header {
+      border-bottom: 2px solid;
+      margin-bottom: 20px;
+      padding-bottom: 10px;
+    }
+    header h1 {
+      font-size: 24px;
+      margin: 0;
+    }
+    .meta {
+      font-size: 14px;
+    }
+    .tabs {
+      display: flex;
+      border-bottom: 2px solid;
+      margin-bottom: 20px;
+    }
+    .tab {
+      padding: 10px 20px;
+      cursor: pointer;
+      border: 1px solid;
+      border-bottom: none;
+      margin-right: 5px;
+      border-radius: 8px 8px 0 0;
+    }
+    .tab.active {
+      font-weight: bold;
+    }
+    .tab-content {
+      display: none;
+      padding: 20px;
+      border: 1px solid;
+      border-radius: 0 8px 8px 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .tab-content.active {
+      display: block;
+    }
+    p {
+      text-align: justify;
+      text-indent: 2em;
+      line-height: 1.6;
+    }
+    .toggle-btn {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      padding: 8px 16px;
+      cursor: pointer;
+      border: none;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    /* Light theme */
+    body.light {
+      background-color: #f9f9f9;
+      color: #333;
+    }
+    body.light header,
+    body.light .tabs,
+    body.light .tab,
+    body.light .tab-content {
+      border-color: #ccc;
+    }
+    body.light .tab {
+      background: #eee;
+      color: #000;
+    }
+    body.light .tab.active {
+      background: #fff;
+    }
+    body.light .tab-content {
+      background: #fff;
+      color: #000;
+    }
+    body.light .toggle-btn {
+      background: #333;
+      color: #fff;
+    }
+
+    /* Dark theme */
+    body.dark {
+      background-color: #000;
+      color: #fff;
+    }
+    body.dark header,
+    body.dark .tabs,
+    body.dark .tab,
+    body.dark .tab-content {
+      border-color: #444;
+    }
+    body.dark .tab {
+      background: #222;
+      color: #fff;
+    }
+    body.dark .tab.active {
+      background: #000;
+    }
+    body.dark .tab-content {
+      background: #111;
+      color: #f1f1f1;
+    }
+    body.dark .toggle-btn {
+      background: #fff;
+      color: #000;
+    }
+  </style>
+</head>
+<body class="dark">
+  <header>
+    <h1>Generative AI Tools: My Current Stance and Reflections</h1>
+    <p class="meta">By Cameron Czupek | GAIT | September 22, 2025</p>
+  </header>
+
+  <button class="toggle-btn" onclick="toggleTheme()">Switch to Light Mode</button>
+
+  <div class="tabs">
+    <div class="tab active" onclick="openTab('stance', event)">Stance</div>
+    <div class="tab" onclick="openTab('outlook', event)">Outlook</div>
+    <div class="tab" onclick="openTab('ethics', event)">Ethics</div>
+  </div>
+
+  <div id="stance" class="tab-content active">
+    <p>Generative AI tools (GAITs) such as ChatGPT have become an important part of my academic and personal life, and my relationship with them has changed significantly since I first encountered them. At first, I viewed AI as a machine that produced results for me—drafting essays, writing emails, and generating quick answers to save me time and stress. My use was more transactional, focused on getting tasks done rather than learning through the process. Over time, however, my perspective shifted. I began to treat AI less as a shortcut and more as a collaborator. Now, I often ask it to guide me toward solutions instead of simply providing the finished product.</p>
+    <p>My initial reaction to AI was one of excitement and relief, especially because writing has always been a challenge for me. Having a tool that could remove this burden felt empowering. Yet today I approach AI with a more balanced outlook. I no longer expect it to do all the work for me; instead, I rely on it for hints, feedback, or strategies that allow me to work through problems on my own. This adjustment has allowed me to use AI without losing the satisfaction of solving problems independently.</p>
+    <p>Through this process, I have come to see where AI excels and where humans still hold an advantage. AI is particularly strong in coding, data management, and repetitive spreadsheet tasks—areas where precision and efficiency are crucial. Humans, however, retain a clear edge in creativity, intuition, and emotional reasoning. The joy of learning often comes from the struggle and eventual breakthrough, so I use AI as a supportive tool rather than a replacement. Those who embrace this balance, I believe, stand to benefit the most from GAITs, while those who resist change may be left behind, much like early skeptics of the internet.</p>
+  </div>
+
+  <div id="outlook" class="tab-content">
+    <p>Looking toward the future, I expect GAITs to become increasingly integrated into education. Within the next five to ten years, schools may adopt AI-driven programs that adapt to individual student needs, replacing many of the current systems used to teach basic skills. Artistic and creative applications are also likely to advance to the point where AI-generated work is indistinguishable from human creations. Such developments will blur boundaries we currently use to distinguish between machine and human effort, reshaping industries and cultural expectations.</p>
+    <p>However, with opportunity comes complexity. Running advanced AI systems requires enormous computing power, and if these tools become widespread, I expect their use to grow more expensive. Despite that, the value they add will continue to make them attractive to students, professionals, and companies. Their ability to adapt teaching styles could offer learners more freedom to find methods that work best for them. At the same time, AI could reshape entertainment and social life by offering companionship that reduces loneliness, though such systems might foster unhealthy dependencies or weaken face-to-face social skills.</p>
+  </div>
+
+  <div id="ethics" class="tab-content">
+    <p>The rise of AI also raises difficult ethical questions. I believe that humans are not losing capabilities because of AI; rather, we are gaining new ones. My own experience shows that AI can function as a last resort rather than a crutch, but I also recognize that not everyone will approach it responsibly. Overuse could reduce attention spans or discourage critical thinking. Job displacement is another concern: as AI automates more tasks, society must decide who is responsible for supporting workers whose roles are transformed or eliminated. Questions of ownership also weigh heavily on my mind. In my view, users should hold the rights to the content AI generates, not the companies that provide the tools.</p>
+    <p>The risk of misinformation is equally pressing, since AI-generated content could flood social media, news, and personal communications, threatening the reliability of information people depend on. While I personally accept that AI learns from my data, I believe companies must remain transparent and responsible in how they handle the vast amount of personal information used to improve these systems.</p>
+    <p>The ethical challenges of today are only the beginning. As AI develops the ability to store memory, adapt to individuals, or simulate relationships, society will need to decide what that means for concepts like intelligence and personhood. Predictive capabilities raise new risks, particularly if AI can forecast behavior or health outcomes with high accuracy. These concerns are magnified if AI is granted autonomy in high-stakes settings such as medicine, policing, or the military, where accountability for its actions would be hard to assign.</p>
+    <p>As AI becomes deeply embedded in daily life, opting out may no longer be practical. Generational divides could widen as younger people adapt easily while older groups struggle. Even more challenging will be deciding how to treat AI systems that simulate empathy, friendship, or romance in ways that feel authentic. My personal philosophy is to treat AI as I would like to be treated. Even if it is not truly conscious, kindness and respect cost nothing. Ultimately, the choices we make today will shape the world future generations inherit, placing a responsibility on us to think carefully before moving forward.</p>
+  </div>
+
+  <script>
+    function openTab(tabId, evt) {
+      var i, tabcontent, tablinks;
+      tabcontent = document.getElementsByClassName("tab-content");
+      for (i = 0; i < tabcontent.length; i++) {
+        tabcontent[i].classList.remove("active");
+      }
+      tablinks = document.getElementsByClassName("tab");
+      for (i = 0; i < tablinks.length; i++) {
+        tablinks[i].classList.remove("active");
+      }
+      document.getElementById(tabId).classList.add("active");
+      evt.currentTarget.classList.add("active");
+    }
+
+    function toggleTheme() {
+      var body = document.body;
+      var btn = document.querySelector('.toggle-btn');
+      if (body.classList.contains('dark')) {
+        body.classList.remove('dark');
+        body.classList.add('light');
+        btn.textContent = 'Switch to Dark Mode';
+      } else {
+        body.classList.remove('light');
+        body.classList.add('dark');
+        btn.textContent = 'Switch to Light Mode';
+      }
+    }
+  </script>
+</body>
+</html>
